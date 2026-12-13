@@ -1,0 +1,24 @@
+{
+  "name": "ClipKarya AI Studio PRO",
+  "short_name": "ClipKarya PRO",
+  "description": "Studio kreator video: impor, auto clip, subtitle, edit, dan ekspor dalam satu workspace.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060d0b",
+  "theme_color": "#07110e",
+  "categories": [
+    "video",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
